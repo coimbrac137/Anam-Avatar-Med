@@ -12,7 +12,7 @@ A plataforma captura a fala do médico durante a simulação, processa as transc
     
 1. **Simulação:** O médico interage com um paciente virtual (avatar) em inglês através do widget da Anam AI.
 2. **Captura:** O sistema escuta e captura as transcrições da conversa via eventos do widget.
-3. **Avaliação:** A plataforma calcula o score com base em cinco pilares:
+3. **Avaliação:** A plataforma calcula o score com base em cinco pilares:   
    - Tempo de fala;
    - Quantidade de palavras ditas;
    - Tamanho médio das frases;
